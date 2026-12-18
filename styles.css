@@ -27,3 +27,11 @@
  #founders .founder-card img{height:135px;max-height:135px}
  #founders .founder-card h3{font-size:13px;padding:10px 5px}
 }
+
+/* Compact founder portraits - final override */
+#founders .founder-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,150px))!important;justify-content:center!important;gap:14px!important;}
+#founders .founder-card{width:100%!important;max-width:150px!important;margin:0 auto!important;}
+#founders .founder-card img{display:block!important;width:100%!important;height:125px!important;max-height:125px!important;object-fit:cover!important;object-position:center 20%!important;}
+#founders .founder-card h3{font-size:14px!important;line-height:1.35!important;padding:9px 5px!important;}
+@media(max-width:760px){#founders .founder-grid{grid-template-columns:repeat(2,minmax(0,118px))!important;gap:10px!important;}#founders .founder-card{max-width:118px!important;}#founders .founder-card img{height:105px!important;max-height:105px!important;}#founders .founder-card h3{font-size:12px!important;padding:8px 3px!important;}}
+@media(max-width:360px){#founders .founder-grid{grid-template-columns:repeat(2,minmax(0,108px))!important;}#founders .founder-card{max-width:108px!important;}#founders .founder-card img{height:96px!important;max-height:96px!important;}}
