@@ -51,3 +51,12 @@
 .committee-photo-card span{display:block;margin-top:10px;color:#64748b;font-size:13px}
 .committee-photo-card h3{font-size:15px;line-height:1.45;margin:4px 0 2px;overflow-wrap:anywhere}
 @media(max-width:640px){.committee-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px auto 26px}.committee-photo-card{padding:9px}.committee-photo-card img{height:125px}.committee-photo-card h3{font-size:13px}}
+
+/* Official institutional profile */
+.official-profile-content{max-width:900px;margin:0 auto;display:grid;gap:18px;color:var(--text,#24352b);line-height:1.9}
+.official-profile-content>p{margin:0}
+.official-profile-subsection{padding:20px 22px;border-left:4px solid #2f855a;background:rgba(47,133,90,.07);border-radius:10px}
+.official-profile-subsection h3{margin:0 0 6px;font-size:1.15rem}
+.official-profile-subsection p{margin:0}
+.official-profile-slogan{text-align:center;padding-top:12px;font-weight:600}
+.official-profile-slogan em{display:inline-block;margin-top:5px;color:#2f855a}
