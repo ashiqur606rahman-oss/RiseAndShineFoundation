@@ -35,3 +35,10 @@
 #founders .founder-card h3{font-size:14px!important;line-height:1.35!important;padding:9px 5px!important;}
 @media(max-width:760px){#founders .founder-grid{grid-template-columns:repeat(2,minmax(0,118px))!important;gap:10px!important;}#founders .founder-card{max-width:118px!important;}#founders .founder-card img{height:105px!important;max-height:105px!important;}#founders .founder-card h3{font-size:12px!important;padding:8px 3px!important;}}
 @media(max-width:360px){#founders .founder-grid{grid-template-columns:repeat(2,minmax(0,108px))!important;}#founders .founder-card{max-width:108px!important;}#founders .founder-card img{height:96px!important;max-height:96px!important;}}
+
+/* Central committee member list */
+.committee-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:28px}
+.committee-member{display:flex;flex-direction:column;gap:6px;padding:16px 18px;background:#fff;border:1px solid #e2eae2;border-radius:12px;box-shadow:0 5px 18px #193e200b}
+.committee-member span{font-size:13px;color:#52745b;font-weight:600}
+.committee-member strong{font-size:16px;line-height:1.45;color:var(--green)}
+@media(max-width:600px){.committee-list{grid-template-columns:1fr;gap:9px}.committee-member{padding:13px 15px}.committee-member strong{font-size:15px}}
