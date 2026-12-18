@@ -42,3 +42,12 @@
 .committee-member span{font-size:13px;color:#52745b;font-weight:600}
 .committee-member strong{font-size:16px;line-height:1.45;color:var(--green)}
 @media(max-width:600px){.committee-list{grid-template-columns:1fr;gap:9px}.committee-member{padding:13px 15px}.committee-member strong{font-size:15px}}
+
+
+/* Central committee portrait cards */
+.committee-photo-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;margin:28px auto 34px;max-width:900px}
+.committee-photo-card{min-width:0;text-align:center;background:#fff;border:1px solid #e5e7eb;border-radius:14px;padding:12px;box-shadow:0 5px 18px rgba(0,0,0,.05)}
+.committee-photo-card img{display:block;width:100%;height:145px;object-fit:cover;object-position:center;border-radius:9px}
+.committee-photo-card span{display:block;margin-top:10px;color:#64748b;font-size:13px}
+.committee-photo-card h3{font-size:15px;line-height:1.45;margin:4px 0 2px;overflow-wrap:anywhere}
+@media(max-width:640px){.committee-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:20px auto 26px}.committee-photo-card{padding:9px}.committee-photo-card img{height:125px}.committee-photo-card h3{font-size:13px}}
